@@ -1,0 +1,47 @@
+.posts {
+  padding: 60px 0;
+  background: #f9f9f9;
+
+  .loading,
+  .error {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #666;
+  }
+
+  &-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+}
+
+.post-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+  overflow: hidden;
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+  }
+
+  &__content {
+    padding: 20px;
+
+    h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    p {
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: #555;
+      margin-bottom: 15px;
+    }
+  }
+}
